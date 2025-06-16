@@ -1,3 +1,4 @@
+
 let Version = "1.6"
 
 console.log("Version: " + Version)
@@ -32,10 +33,10 @@ function Update_Site(data) {
 
 
       if (document.getElementsByClassName("card")[index].childNodes[number]) {
-<<<<<<< HEAD
->>>>>>> 24e743d544d970f0f959e3194fe642923553cdb6
 
-          document.getElementsByClassName("card")[index].childNodes[number].onclick = `NewTabLink(&quot;${indexed.link}&quot;)`
+          document.getElementsByClassName("card")[index].childNodes[number].addEventListener("click", function(){
+            window.open(indexed.link, '_blank').focus();
+        });
         }
         if (document.getElementsByClassName("card")[index].childNodes[number].class == "text2") {
           document.getElementsByClassName("card")[index].childNodes[number].innerHTML= indexed.title
